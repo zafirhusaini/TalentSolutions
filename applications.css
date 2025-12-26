@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #f6f7f9, #eef0f3);
+}
+
+/* HEADER (UNCHANGED) */
+.header {
+    background: #000;
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.app-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+}
+
+/* LEFT SIDE */
+.job-summary {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.job-media {
+    height: 200px;
+    background: linear-gradient(135deg, #000, #555);
+    color: #fff;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.job-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;  
+    display: block;
+}
+
+.poster-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.price-box {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.total {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* RIGHT SIDE */
+.payment {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.payment label {
+    display: block;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.pay-form {
+    display: none;
+    margin-top: 15px;
+}
+
+.pay-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.pay-btn {
+    margin-top: 30px;
+    padding: 14px;
+    width: 100%;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .app-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer {
+    background: #1f7a80;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}

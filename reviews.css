@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #f6f7f9, #eef0f3);
+    color: #1a1a1a;
+    padding-top: 80px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 84px;
+    background: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    z-index: 1000;
+    border-bottom: 5px solid rgba(255, 255, 255, 0.15);
+
+}
+
+.logo {
+  height: 80px;
+  margin-left: -40px;
+    cursor:pointer;
+
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+.nav a.active {
+    text-decoration: underline;
+}
+
+.auth a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #000, #555);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* ================= LAYOUT ================= */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px;
+    display: grid;
+    grid-template-columns: 2.4fr 1fr;
+    gap: 50px;
+}
+
+/* ================= SORT BAR ================= */
+.sort-bar {
+    margin-bottom: 24px;
+}
+
+.sort-bar select {
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid #dcdcdc;
+    background: #fff;
+    font-size: 14px;
+}
+
+/* ================= REVIEW FEED ================= */
+.review-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+/* ================= REVIEW CARD ================= */
+.review-post {
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.review-post:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* ================= POST HEADER ================= */
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.review-header strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.review-header small {
+    display: block;
+    font-size: 12px;
+    color: #8a8a8a;
+    margin-top: 2px;
+}
+
+/* ================= CONTENT ================= */
+.review-post h3 {
+    font-size: 19px;
+    margin: 14px 0 8px;
+    font-weight: 600;
+}
+
+.review-post p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #333;
+}
+
+/* ================= IMAGE ================= */
+.review-post img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-top: 16px;
+}
+
+/* ================= STARS ================= */
+.stars {
+    margin-top: 16px;
+    font-size: 18px;
+    color: #f5a623;
+}
+
+/* ================= ADD REVIEW (ENHANCED COMPOSER) ================= */
+.add-review {
+    background: linear-gradient(180deg, #ffffff 0%, #f5f7fa 100%);
+    border-radius: 24px;
+    padding: 36px;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.14);
+    position: sticky;
+    margin-top: 100px;    
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+.add-review h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.add-review h2::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #000;
+    border-radius: 3px;
+    margin-top: 8px;
+}
+
+/* ================= FORM ================= */
+.add-review form {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-review input,
+.add-review textarea,
+.add-review select {
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-review textarea {
+    resize: none;
+    height: 110px;
+}
+
+/* ================= INPUT FOCUS ================= */
+.add-review input:focus,
+.add-review textarea:focus,
+.add-review select:focus {
+    outline: none;
+    border-color: #000;
+    box-shadow: 0 0 0 3px rgba(0,0,0,0.08);
+}
+
+/* ================= UPLOAD ================= */
+.upload-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 14px;
+    border: 1px dashed #999;
+    cursor: pointer;
+    width: fit-content;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.upload-btn:hover {
+    background: #f0f0f0;
+    border-color: #000;
+}
+
+/* ================= IMAGE PREVIEW ================= */
+#imagePreview {
+    display: none;
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ================= BUTTON ================= */
+.add-review button {
+    padding: 16px;
+    border-radius: 18px;
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-review button:hover {
+    background: #e53935;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .add-review {
+        position: static;
+        margin-top: 30px;
+    }
+}
+
+.footer {
+    background: #1f7a80;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}

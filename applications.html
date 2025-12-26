@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentSolutions | Application & Payment</title>
+<link rel="stylesheet" href="applications.css">
+</head>
+<body>
+
+<!-- HEADER (DO NOT CHANGE) -->
+<header class="header">
+    <div class="brand" onclick="location.href='index.html'">TalentSolutions</div>
+</header>
+
+<main class="app-container">
+
+    <!-- LEFT : JOB SUMMARY -->
+    <section class="job-summary">
+
+        <button class="back-btn" onclick="goBack()">← Back to Jobs</button>
+
+        <div class="job-media">
+            <img src="images/image1.jpg" >
+        </div>
+
+        <h2 id="jobTitle"></h2>
+        <p><strong>Category:</strong> <span id="jobCategory"></span></p>
+
+        <div class="price-box">
+            <p>Job Price: RM <span id="jobPrice"></span></p>
+            <p>Service Charge (10%): RM <span id="serviceCharge"></span></p>
+            <p class="total">Total Payment: RM <span id="totalPrice"></span></p>
+        </div>
+    </section>
+
+    <!-- RIGHT : PAYMENT -->
+    <section class="payment">
+
+        <h2>Payment Method</h2>
+
+        <label>
+            <input type="radio" name="payment" value="bank">
+            Online Banking
+        </label>
+
+        <label>
+            <input type="radio" name="payment" value="card">
+            Credit / Debit Card
+        </label>
+
+        <label>
+            <input type="radio" name="payment" value="paypal">
+            PayPal
+        </label>
+
+        <form id="bankForm" class="pay-form">
+            <input type="text" placeholder="Bank Name">
+            <input type="text" placeholder="Account Holder Name">
+        </form>
+
+        <form id="cardForm" class="pay-form">
+            <input type="text" placeholder="Card Number">
+            <input type="text" placeholder="Expiry Date (MM/YY)">
+            <input type="text" placeholder="CVV">
+        </form>
+
+        <form id="paypalForm" class="pay-form">
+            <input type="email" placeholder="PayPal Email">
+        </form>
+
+        <button class="pay-btn">Confirm & Pay</button>
+    </section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    
+    <div class="footer-bottom">
+            <p>© 2025 TalentSolutions. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="applications.js"></script>
+</body>
+</html>

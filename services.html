@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentSolutions | Jobs</title>
+<link rel="stylesheet" href="services.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="images-fahmi/image-2.png" onclick="location.href='index.html'"class="logo" alt="TalentSolutions">
+    <nav class="nav">
+        <a href="services.html">Services</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Us</a>
+    </nav>
+
+    <div class="auth" id="authArea">
+        <a href="login.html" id="loginBtn">Sign In / Register</a>
+    </div>
+</header>
+
+
+<!-- ===== HERO BANNER ===== -->
+<section class="banner">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+        <h1>Find the Right Job. Hire the Right Talent.</h1>
+        <p>Browse opportunities or post projects to connect with professionals worldwide.</p>
+    </div>
+</section>
+
+<main class="page">
+    <!-- FILTERS -->
+    <aside class="filters">
+        <h3>Category</h3>
+        <select id="categoryFilter">
+            <option value="All">All</option>
+            <option value="Development & IT">Development & IT</option>
+            <option value="Design & Creative">Design & Creative</option>
+            <option value="Sales & Marketing">Sales & Marketing</option>
+            <option value="Writing & Translation">Writing & Translation</option>
+            <option value="Admin & Support">Admin & Support</option>
+            <option value="Finance & Accounting">Finance & Accounting</option>
+        </select>
+
+        <h3>Budget</h3>
+        <select id="priceSort">
+            <option value="default">Default</option>
+            <option value="low">Lowest to Highest</option>
+            <option value="high">Highest to Lowest</option>
+        </select>
+    </aside>
+
+    <!-- JOB CATALOG -->
+    <section class="catalog">
+        <h2>Job Marketplace</h2>
+        <p class="subtitle">Freelancers can browse and apply for available jobs</p>
+        <div class="job-list" id="jobList"></div>
+    </section>
+
+    <!-- POST JOB -->
+    <aside class="poster">
+        <h2>Post a Job</h2>
+        <p>Describe your project and budget to attract freelancers</p>
+
+        <form id="jobForm">
+            <input type="text" id="title" placeholder="Job Title">
+            <select id="category">
+                <option value="">Select Category</option>
+                <option>Development & IT</option>
+                <option>Design & Creative</option>
+                <option>Sales & Marketing</option>
+                <option>Writing & Translation</option>
+                <option>Admin & Support</option>
+                <option>Finance & Accounting</option>
+            </select>
+            <input type="text" id="description" placeholder="Job Description">
+            <input type="number" id="price" placeholder="Budget (RM)">
+            <button type="submit">Post Job</button>
+        </form>
+    </aside>
+</main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    
+    <div class="footer-bottom">
+            <p>© 2025 TalentSolutions. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="services.js"></script>
+</body>
+</html>

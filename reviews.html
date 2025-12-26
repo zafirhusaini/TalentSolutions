@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentSolutions | Reviews</title>
+<link rel="stylesheet" href="reviews.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="images-fahmi/image-2.png" onclick="location.href='index.html'"class="logo" alt="TalentSolutions">
+    <nav class="nav">
+        <a href="services.html">Services</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Us</a>
+    </nav>
+
+    <div class="auth" id="authArea">
+        <a href="login.html" id="loginBtn">Sign In / Register</a>
+    </div>
+</header>
+
+
+<main class="container">
+
+    <!-- REVIEW FEED -->
+    <section class="reviews">
+        <h2>Client Reviews</h2>
+
+        <div class="sort-bar">
+            <select id="sortReviews">
+                <option value="latest">Latest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="high">Highest Rating</option>
+                <option value="low">Lowest Rating</option>
+            </select>
+        </div>
+
+        <div class="review-feed" id="reviewList"></div>
+    </section>
+
+    <!-- SUBMIT REVIEW -->
+    <section class="add-review">
+        <h2>Submit a Review</h2>
+
+        <form id="reviewForm">
+            <input type="text" id="reviewTitle" placeholder="Review Title">
+            <textarea id="reviewText" placeholder="Your Review"></textarea>
+
+            <label class="upload-btn">
+                📷 Choose Photo
+                <input type="file" id="reviewImage" accept="image/*" hidden>
+            </label>
+
+            <img id="imagePreview">
+
+            <select id="rating">
+                <option value="">Rating</option>
+                <option value="5">★★★★★</option>
+                <option value="4">★★★★☆</option>
+                <option value="3">★★★☆☆</option>
+                <option value="2">★★☆☆☆</option>
+                <option value="1">★☆☆☆☆</option>
+            </select>
+
+            <button type="submit">Post Review</button>
+        </form>
+    </section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+    
+    <div class="footer-bottom">
+            <p>© 2025 TalentSolutions. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+<script src="reviews.js"></script>
+</body>
+</html>
